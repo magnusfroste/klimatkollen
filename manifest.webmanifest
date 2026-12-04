@@ -1,0 +1,1 @@
+{"name": "Klimatkollen", "short_name": "Klimatkollen", "start_url": "./", "display": "standalone", "background_color": "#eef5f3", "theme_color": "#1d5e63", "lang": "sv", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
